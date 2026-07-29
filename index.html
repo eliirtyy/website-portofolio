@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portofolio | Elita Rahmah</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#FFE4F2,#F7D8FF,#E9D5FF);
+color:#4A235A;
+overflow-x:hidden;
+}
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.45);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#C026D3;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+font-weight:500;
+color:#7E22CE;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#EC4899;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:120px 10%;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h1{
+font-size:55px;
+margin-bottom:15px;
+color:#A21CAF;
+}
+
+.hero-text h2{
+font-size:28px;
+font-weight:500;
+margin-bottom:20px;
+color:#DB2777;
+}
+
+.hero-text p{
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 35px;
+background:linear-gradient(90deg,#EC4899,#C084FC);
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-weight:600;
+transition:.3s;
+box-shadow:0 10px 25px rgba(236,72,153,.35);
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+.hero-img{
+flex:1;
+display:flex;
+justify-content:center;
+}
+
+.hero-img img{
+width:330px;
+height:330px;
+border-radius:50%;
+object-fit:cover;
+border:8px solid white;
+box-shadow:0 15px 40px rgba(192,132,252,.5);
+}
+
+section{
+padding:90px 10%;
+}
+
+.title{
+text-align:center;
+font-size:38px;
+margin-bottom:45px;
+color:#A21CAF;
+}
+
+.about-box{
+background:rgba(255,255,255,.55);
+backdrop-filter:blur(20px);
+padding:35px;
+border-radius:25px;
+box-shadow:0 10px 35px rgba(0,0,0,.08);
+line-height:1.9;
+}
+
+.data-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+color:#DB2777;
+margin-bottom:10px;
+}
+
+.skills .skill{
+margin:25px 0;
+}
+
+.skills span{
+font-weight:600;
+}
+
+.bar{
+height:12px;
+background:#f3e8ff;
+border-radius:30px;
+overflow:hidden;
+margin-top:10px;
+}
+
+.fill{
+height:100%;
+background:linear-gradient(90deg,#EC4899,#A855F7);
+border-radius:30px;
+}
+
+.contact{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+footer{
+background:#A855F7;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero-text h1{
+font-size:40px;
+}
+
+.hero{
+text-align:center;
+}
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+nav ul{
+gap:15px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">Elita Rahmah</div>
+
+<ul>
+<li><a href="#about">Tentang</a></li>
+<li><a href="#data">Data</a></li>
+<li><a href="#skill">Keahlian</a></li>
+<li><a href="#contact">Kontak</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Elita Rahmah</h1>
+
+<h2>Pelajar SMK Panca Bhakti Rakit</h2>
+
+<p>
+Halo! Saya adalah siswi jurusan Teknik Komputer dan Jaringan yang memiliki minat pada dunia teknologi, desain web, jaringan komputer, serta pengembangan keterampilan digital.
+</p>
+
+<a href="#about" class="btn">Lihat Portofolio</a>
+
+</div>
+
+<div class="hero-img">
+
+<!-- Ganti foto.jpg dengan foto kamu -->
+<img src="https://cdn.phototourl.com/free/2026-07-28-732f43a9-ee77-4091-ac75-cbdb3e9b48eb.jpg" alt="Foto Elita">
+
+</div>
+
+</section>
+<!-- ================= TENTANG ================= -->
+
+<section id="about">
+
+<h2 class="title">Tentang Saya</h2>
+
+<div class="about-box">
+
+<p>
+Halo, saya <b>Elita Rahmah</b>, siswi <b>SMK Panca Bhakti Rakit</b>
+jurusan <b>Teknik Komputer dan Jaringan (TKJ)</b>.
+Saya memiliki minat pada bidang teknologi informasi,
+desain website, jaringan komputer, serta desain grafis
+menggunakan Canva.
+
+Saya senang mempelajari hal baru, mampu bekerja sama
+dalam tim, bertanggung jawab, disiplin, serta selalu
+berusaha memberikan hasil terbaik dalam setiap pekerjaan.
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= DATA DIRI ================= -->
+
+<section id="data">
+
+<h2 class="title">Data Diri</h2>
+
+<div class="data-grid">
+
+<div class="card">
+<h3>👤 Nama</h3>
+<p>Elita Rahmah</p>
+</div>
+
+<div class="card">
+<h3>🎓 Sekolah</h3>
+<p>SMK Panca Bhakti Rakit</p>
+</div>
+
+<div class="card">
+<h3>💻 Jurusan</h3>
+<p>Teknik Komputer dan Jaringan</p>
+</div>
+
+<div class="card">
+<h3>📍 Alamat</h3>
+<p>Purbalingga, Jawa Tengah</p>
+</div>
+
+<div class="card">
+<h3>📧 Email</h3>
+<p>elitarahmah3029@gmail.com</p>
+</div>
+
+<div class="card">
+<h3>📱 WhatsApp</h3>
+<p>0882007730245</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PENDIDIKAN ================= -->
+
+<section>
+
+<h2 class="title">Riwayat Pendidikan</h2>
+
+<div class="data-grid">
+
+<div class="card">
+<h3>SD</h3>
+<p>SD N 1 Karanggedang</p>
+</div>
+
+<div class="card">
+<h3>SMP</h3>
+<p>SMP N 3 Bukateja</p>
+</div>
+
+<div class="card">
+<h3>SMK</h3>
+<p>SMK Panca Bhakti Rakit</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= KEAHLIAN ================= -->
+
+<section id="skill">
+
+<h2 class="title">Keahlian</h2>
+
+<div class="skills">
+
+<div class="skill">
+<span>HTML</span>
+<div class="bar">
+<div class="fill" style="width:90%;"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>CSS</span>
+<div class="bar">
+<div class="fill" style="width:85%;"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>JavaScript</span>
+<div class="bar">
+<div class="fill" style="width:70%;"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>Canva</span>
+<div class="bar">
+<div class="fill" style="width:95%;"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>Microsoft Office</span>
+<div class="bar">
+<div class="fill" style="width:90%;"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>Jaringan Komputer</span>
+<div class="bar">
+<div class="fill" style="width:80%;"></div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PORTOFOLIO ================= -->
+
+<section>
+
+<h2 class="title">Portofolio</h2>
+
+<div class="data-grid">
+
+<div class="card">
+<h3>🌐 Website Portofolio</h3>
+<p>Membuat website portofolio menggunakan HTML dan CSS dengan desain modern.</p>
+</div>
+
+<div class="card">
+<h3>🎨 Desain Canva</h3>
+<p>Membuat poster, banner, dan desain media sosial menggunakan Canva.</p>
+</div>
+
+<div class="card">
+<h3>🖥️ Jaringan Komputer</h3>
+<p>Konfigurasi jaringan dasar, VoIP, dan simulasi menggunakan Cisco Packet Tracer.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= SERTIFIKAT ================= -->
+
+<section>
+
+<h2 class="title">Sertifikat</h2>
+
+<div class="data-grid">
+
+<div class="card">
+<h3>🏆 Sertifikat 1</h3>
+<p>Belum ada.</p>
+</div>
+
+<div class="card">
+<h3>🥇 Sertifikat 2</h3>
+<p>Belum ada.</p>
+</div>
+
+<div class="card">
+<h3>📜 Sertifikat 3</h3>
+<p>Belum ada.</p>
+</div>
+
+</div>
+
+</section>
+<!-- ================= KONTAK ================= -->
+
+<section id="contact">
+
+<h2 class="title">Kontak Saya</h2>
+
+<div class="contact">
+
+<div class="card">
+<h3>📧 Email</h3>
+<p>elitarahmah3029@gmail.com</p>
+</div>
+
+<div class="card">
+<h3>📱 WhatsApp</h3>
+<p>0882007730245</p>
+</div>
+
+<div class="card">
+<h3>📸 Instagram</h3>
+<p>@xrzhmaa.c</p>
+</div>
+
+<div class="card">
+<h3>📍 Alamat</h3>
+<p>Purbalingga, Jawa Tengah</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Tombol Back To Top -->
+
+<button id="topBtn">↑</button>
+
+<footer>
+
+<h3>Elita Rahmah</h3>
+
+<p>Terima kasih telah mengunjungi website portofolio saya.</p>
+
+<p style="margin-top:15px;">
+© 2026 Elita Rahmah | All Rights Reserved
+</p>
+
+</footer>
+
+<style>
+
+/* Back To Top */
+
+#topBtn{
+
+display:none;
+
+position:fixed;
+
+bottom:30px;
+
+right:30px;
+
+border:none;
+
+width:55px;
+
+height:55px;
+
+border-radius:50%;
+
+font-size:22px;
+
+cursor:pointer;
+
+color:white;
+
+background:linear-gradient(135deg,#EC4899,#A855F7);
+
+box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+transition:.3s;
+
+}
+
+#topBtn:hover{
+
+transform:scale(1.1);
+
+}
+
+/* Animasi */
+
+.hidden{
+
+opacity:0;
+
+transform:translateY(50px);
+
+transition:all .8s ease;
+
+}
+
+.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+</style>
+
+<script>
+
+/* Back To Top */
+
+const topBtn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+
+if(document.documentElement.scrollTop>300){
+
+topBtn.style.display="block";
+
+}else{
+
+topBtn.style.display="none";
+
+}
+
+}
+
+topBtn.onclick=function(){
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+}
+
+/* Animasi Scroll */
+
+const observer=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}
+
+});
+
+});
+
+document.querySelectorAll("section").forEach((el)=>{
+
+el.classList.add("hidden");
+
+observer.observe(el);
+
+});
+
+/* Efek mengetik */
+
+const text="Pelajar SMK Panca Bhakti Rakit | Teknik Komputer dan Jaringan";
+
+let i=0;
+
+const target=document.querySelector(".hero-text h2");
+
+target.innerHTML="";
+
+function typing(){
+
+if(i<text.length){
+
+target.innerHTML+=text.charAt(i);
+
+i++;
+
+setTimeout(typing,60);
+
+}
+
+}
+
+typing();
+
+</script>
+
+</body>
+</html>
